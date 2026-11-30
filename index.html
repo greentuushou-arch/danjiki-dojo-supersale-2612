@@ -12,7 +12,7 @@
 <style>
 /* =========================================================
    断食道場SHOP 楽天スーパーSALE 2026年12月（クリスマス版）
-   ・内容はブラックフライデー版と同じ（15%先着→10%自動切替／お試し2クーポン／サブロー福袋(12/3〜6)／定期購入1回目実質半額／ポケット6包1,000円ぽっきり／味から選ぶ／読みもの）
+   ・内容はブラックフライデー版と同じ（15%先着→10%自動切替／15包まとめ買い3クーポン(20%/2箱目45%/3箱目無料)／サブロー福袋(12/3〜6)／定期購入1回目実質半額／ポケット6包1,000円ぽっきり／味から選ぶ／読みもの）
    ・配色＝クリスマスの赤 × もみの木の緑 × 金 × 雪の白
    ・FV＝赤い夜空に雪、もみの木の前に優光泉のボトル
    ・文字の影・縁取りは使わない／英字の飾りラベルは使わない
@@ -79,8 +79,11 @@ a{color:inherit;text-decoration:none}
 .fv-ttl .rk{font-family:"Jost",sans-serif;font-weight:600;letter-spacing:-.01em}
 .fv-ttl .sp{font-weight:900;letter-spacing:.02em}
 .fv-ttl .r2{display:block;margin-top:.02em;font-family:"Jost",sans-serif;font-weight:600;font-size:min(42vw,226px);line-height:.86;letter-spacing:-.03em}
-.fv-ja{margin-top:16px;font-size:17px;font-weight:700;letter-spacing:.24em;color:#ffe3e6}
-.fv-ja b{color:#fff;font-weight:900}
+.fv-id{margin:20px auto 0;max-width:470px;padding:16px 14px 14px;background:#fff;color:var(--ink);border-radius:14px;box-shadow:0 0 0 3px var(--gold)}
+.fv-id-k{display:inline-block;padding:3px 16px;border-radius:999px;background:var(--green);color:#fff;font-size:min(3.8vw,19px);font-weight:900;letter-spacing:.02em;white-space:nowrap}
+.fv-id-n{margin-top:8px;font-size:min(6vw,30px);font-weight:900;line-height:1.35;letter-spacing:.04em}
+.fv-id-n b{margin-left:.3em;font-size:1.3em;color:var(--green)}
+.fv-id-s{margin-top:2px;font-size:min(3.6vw,16px);white-space:nowrap;font-weight:700;color:var(--sub)}
 
 .stage{position:relative;height:500px;margin:0 auto;max-width:480px}
 .tree{position:absolute;left:50%;bottom:26px;width:380px;margin-left:-190px}
@@ -211,7 +214,10 @@ a{color:inherit;text-decoration:none}
 .teiki{background:var(--green);color:#fff;overflow:hidden}
 .teiki>*:not(.snow){position:relative;z-index:1}
 .teiki .h2{margin-top:16px}
-.tk-new{display:inline-block;margin-top:10px;padding:5px 20px;border:2px solid var(--gold-l);border-radius:999px;font-size:18px;font-weight:900;letter-spacing:.08em;color:var(--gold-l)}
+.tk-new{display:flex;align-items:center;justify-content:center;gap:12px;margin:18px auto 0;max-width:440px;padding:12px 18px;background:#fff;color:var(--green);border-radius:14px;box-shadow:0 0 0 3px #00a051}
+.tk-new .wk{width:38px;height:50px;flex:none}
+.tk-new span{font-size:min(5.2vw,28px);white-space:nowrap;font-weight:900;line-height:1.25;letter-spacing:.02em;text-align:left}
+.tk-new small{display:block;font-size:15px;color:var(--sub);letter-spacing:.08em}
 .tk-big{margin-top:18px;line-height:1;display:flex;align-items:baseline;justify-content:center;flex-wrap:wrap;gap:0 .15em}
 .tk-big .a{font-size:min(6.8vw,40px);font-weight:900}
 .tk-big .b{font-size:min(7.6vw,46px);font-weight:900;color:var(--gold-l)}
@@ -246,8 +252,26 @@ a{color:inherit;text-decoration:none}
 .ti .now small{font-size:15px;font-weight:900}
 .teiki .note{text-align:center}
 
+/* ---------- 15包まとめ買い 3枚 ---------- */
+.mt3{margin-top:24px;display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+.mt{display:flex;flex-direction:column;align-items:center;background:#fff;border-radius:12px;overflow:hidden;box-shadow:0 0 0 2px var(--red),0 10px 24px #8f0c221f;color:var(--red);transition:transform .2s var(--ease)}
+.mt:hover{transform:translateY(-3px)}
+.mt .k{align-self:stretch;background:var(--red);color:#fff;padding:8px 4px;font-size:20px;font-weight:900;letter-spacing:.08em}
+.mt .off{margin:18px 0 14px;font-size:min(10.6vw,64px)}
+.mt .fr-t{margin:18px 0 14px;font-size:min(9vw,50px);font-weight:900;line-height:1.1}
+.mt .g{margin:auto 8px 12px;align-self:stretch;padding:10px 4px;background:var(--green);color:#fff;border-radius:999px;font-size:14px;font-weight:900;white-space:nowrap;box-shadow:0 4px 0 var(--green-d)}
+.sum{margin-top:22px;padding:16px 14px 14px;background:#fff;border-radius:12px;border:2px dashed var(--gold)}
+.sum .l{font-size:20px;font-weight:900}
+.sum .v{margin-top:4px;display:flex;align-items:center;justify-content:center;gap:10px;line-height:1;white-space:nowrap;color:var(--price)}
+.sum .v s{font-family:"Jost",sans-serif;font-size:24px;font-weight:500;color:var(--sub)}
+.sum .v .ar{width:10px;height:10px;border-top:3px solid var(--red);border-right:3px solid var(--red);transform:rotate(45deg)}
+.sum .v b{font-family:"Jost",sans-serif;font-size:min(11vw,64px);font-weight:600}
+.sum .v small{font-size:22px;font-weight:900;margin-left:-6px}
+.sum .n{margin-top:8px;font-size:14px;color:var(--sub)}
+
 /* ---------- お試し：対象商品 ---------- */
 .ticket+.ticket{margin-top:30px}
+.trial .common{margin-top:44px}
 .common{position:relative;margin-top:50px;padding:34px 16px 16px;border:2px solid var(--green);border-radius:12px;background:#fff}
 .common-h{position:absolute;left:50%;top:0;transform:translate(-50%,-50%);display:flex;align-items:center;gap:8px;white-space:nowrap;background:var(--green);color:#fff;padding:7px 20px;border-radius:999px;font-weight:900;font-size:17px;letter-spacing:.04em}
 .common-h i{font-style:normal;font-family:"Jost",sans-serif;color:var(--gold-l)}
@@ -483,6 +507,7 @@ a{color:inherit;text-decoration:none}
 <body class="no-js">
 
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="wakaba" viewBox="0 0 40 52"><path d="M20 14 2 2v34l18 14z" fill="#ffd400" stroke="#fff" stroke-width="2.5" stroke-linejoin="round"/><path d="M20 14 38 2v34L20 50z" fill="#00a051" stroke="#fff" stroke-width="2.5" stroke-linejoin="round"/></symbol>
   <symbol id="star" viewBox="0 0 24 24"><path d="M12 1.5l2.9 6.6 7.1.6-5.4 4.7 1.6 7-6.2-3.7-6.2 3.7 1.6-7L2 8.7l7.1-.6z"/></symbol>
 </svg>
 
@@ -497,8 +522,8 @@ a{color:inherit;text-decoration:none}
     <nav class="guide">
       <a href="#fuku"><svg><use href="#star"/></svg>サブロー福袋（12/3〜6）</a>
       <a href="#dash"><svg><use href="#star"/></svg>スタートダッシュ15%OFF</a>
-      <a href="#teiki"><svg><use href="#star"/></svg>定期購入 1回目実質半額</a>
-      <a href="#trial"><svg><use href="#star"/></svg>お試し商品クーポン</a>
+      <a href="#teiki"><svg viewBox="0 0 40 52" style="width:12px;height:16px"><use href="#wakaba"/></svg>新規 定期購入 実質半額</a>
+      <a href="#trial"><svg><use href="#star"/></svg>15包まとめ買いクーポン</a>
       <a href="#pocket6"><svg><use href="#star"/></svg>6包 1,000円ぽっきり</a>
       <a href="#flavor"><svg><use href="#star"/></svg>味から選ぶ</a>
       <a href="#reads"><svg><use href="#star"/></svg>読みもの</a>
@@ -544,7 +569,11 @@ a{color:inherit;text-decoration:none}
     </div>
     <p class="fv-kicker">ファスティングはじめるなら今!</p>
     <h1 class="fv-ttl"><span class="r1"><span class="rk">Rakuten</span><span class="sp">スーパー</span></span><span class="r2 gold-t">SALE</span></h1>
-    <p class="fv-ja">酵素ドリンク<b> 優光泉</b></p>
+    <div class="fv-id">
+      <p class="fv-id-k">ファスティング・置き換えダイエットに</p>
+      <p class="fv-id-n"><span class="ib">国産の酵素ドリンク</span><b class="ib">優光泉</b></p>
+      <p class="fv-id-s">128種類以上の素材から生まれた植物性発酵飲料</p>
+    </div>
 
     <div class="stage" aria-hidden="true">
       <svg class="tree" viewBox="0 0 300 360">
@@ -624,8 +653,8 @@ a{color:inherit;text-decoration:none}
         <p class="dash-until"><span class="n">12.5</span><span class="w">（土）</span><span class="t">23:59</span><span class="m">まで</span></p>
         <p class="dash-sub"><span class="ib">先着<b>200</b>名様・</span><span class="ib">なくなり次第終了</span></p>
       </div>
-      <!-- 15%OFFクーポンURL：href="#" を差し替え（#のままだと「クーポン準備中」表示） -->
-      <a class="ticket rv" href="#" target="_blank" rel="noopener">
+      <!-- 15%OFFクーポン（12/3〜12/5・先着200名） -->
+      <a class="ticket rv" href="https://coupon.rakuten.co.jp/getCoupon?getkey=U0tMUC1ITjZGLUpBV1ktQ1Y3SA--&amp;rt=" target="_blank" rel="noopener">
         <p class="what">店内全品</p>
         <div class="body"><span class="off"><b>15</b><span class="off__u"><i class="p">%</i><i class="o">OFF</i></span></span><span class="cpn">クーポン</span></div>
         <div class="perf"><i></i><i></i></div>
@@ -638,8 +667,8 @@ a{color:inherit;text-decoration:none}
         <p class="dash-until"><span class="n">12.11</span><span class="w">（金）</span><span class="t">1:59</span><span class="m">まで</span></p>
         <p class="dash-sub"><span class="ib">まだ間に合う！</span><span class="ib">店内全品<b>10</b>%OFF</span></p>
       </div>
-      <!-- 10%OFFクーポンURL：href="#" を差し替え -->
-      <a class="ticket rv" href="#" target="_blank" rel="noopener">
+      <!-- 10%OFFクーポン（12/6以降） -->
+      <a class="ticket rv" href="https://coupon.rakuten.co.jp/getCoupon?getkey=S1hGWi1aU1c2LUg1NEEtNEM0UQ--&amp;rt=" target="_blank" rel="noopener">
         <p class="what">店内全品</p>
         <div class="body"><span class="off"><b>10</b><span class="off__u"><i class="p">%</i><i class="o">OFF</i></span></span><span class="cpn">クーポン</span></div>
         <div class="perf"><i></i><i></i></div>
@@ -675,8 +704,9 @@ a{color:inherit;text-decoration:none}
   <section class="sec teiki" id="teiki">
     <div class="snow" data-snow="22" aria-hidden="true"></div>
     <p class="rib gold rv">スーパーSALE期間限定</p>
+    <p class="tk-new rv"><svg class="wk"><use href="#wakaba"/></svg><span><small>はじめての方へ</small>新規 定期購入キャンペーン</span></p>
     <h2 class="h2 rv"><span class="ib">定期購入、</span><span class="ib">はじめませんか?</span></h2>
-    <p class="tk-new rv">新規お申し込みキャンペーン中</p>
+    
     <p class="tk-big rv"><span class="a">新規お申し込み</span><span class="b">1回目</span><span class="a">が</span></p>
     <p class="tk-han rv"><small>実質</small>半額</p>
 
@@ -691,7 +721,7 @@ a{color:inherit;text-decoration:none}
 
     <!-- 定期購入29%OFFクーポンURL：href="#" を差し替え -->
     <a class="ticket rv" href="#" target="_blank" rel="noopener">
-      <p class="what"><span class="ib">定期購入</span> <span class="ib">新規お申し込み1回目</span></p>
+      <p class="what"><span class="ib">新規 定期購入</span> <span class="ib">お申し込み1回目</span></p>
       <div class="body"><span class="off"><b>29</b><span class="off__u"><i class="p">%</i><i class="o">OFF</i></span></span><span class="cpn">クーポン</span></div>
       <div class="perf"><i></i><i></i></div>
       <span class="get">定期購入29%OFFクーポンを獲得する</span>
@@ -729,58 +759,66 @@ a{color:inherit;text-decoration:none}
     <p class="note rv">※商品ページで「定期購入」を選んでお申し込みください。クーポンは定期購入の新規お申し込み1回目のみご利用いただけます。2回目以降は定期価格（20%OFF）でお届けします。</p>
   </section>
 
-  <!-- ===== お試し商品クーポン ===== -->
+  <!-- ===== ポケット優光泉15包シリーズ まとめ買いクーポン ===== -->
   <section class="sec cream trial" id="trial">
     <p class="orn rv"><svg><use href="#star"/></svg></p>
-    <h2 class="h2 rv"><span class="ib">お試し商品は</span><span class="ib">2つのクーポンで</span></h2>
+    <h2 class="h2 rv"><span class="ib">ポケット優光泉15包は</span><span class="ib">まとめ買いがお得</span></h2>
+    <p class="lead rv"><span class="ib">1箱目・2箱目・3箱目</span><span class="ib">それぞれに使えるクーポンを用意しました。</span></p>
 
-    <!-- お試し20%OFFクーポンURL：href="#" を差し替え -->
-    <a class="ticket rv" href="#" target="_blank" rel="noopener">
-      <p class="what"><span class="badge">期間限定</span>お試し商品 全品</p>
-      <div class="body"><span class="off"><b>20</b><span class="off__u"><i class="p">%</i><i class="o">OFF</i></span></span><span class="cpn">クーポン</span></div>
-      <div class="perf"><i></i><i></i></div>
-      <span class="get">20%OFFクーポンを獲得する</span>
-    </a>
-
-    <!-- 3箱で1箱無料クーポンURL：href="#" を差し替え -->
-    <a class="ticket free rv" href="#" target="_blank" rel="noopener">
-      <p class="what"><span class="badge">期間限定</span>お試し商品を<b> 3</b>箱ご購入で</p>
-      <div class="body"><span class="free-t"><b>1</b>箱無料</span><span class="cpn">クーポン</span></div>
-      <div class="perf"><i></i><i></i></div>
-      <span class="get">1箱無料クーポンを獲得する</span>
-    </a>
+    <div class="mt3 rv">
+      <a class="mt" href="https://coupon.rakuten.co.jp/getCoupon?getkey=TTZERC1TRTlWLUVTSkktUzFZUg--&amp;rt=" target="_blank" rel="noopener">
+        <span class="k">1箱目</span>
+        <span class="off"><b>20</b><span class="off__u"><i class="p">%</i><i class="o">OFF</i></span></span>
+        <span class="g">クーポン獲得</span>
+      </a>
+      <a class="mt" href="https://coupon.rakuten.co.jp/getCoupon?getkey=RkdURi1RQk1YLTRaWUEtWTU2SA--&amp;rt=" target="_blank" rel="noopener">
+        <span class="k">2箱目</span>
+        <span class="off"><b>45</b><span class="off__u"><i class="p">%</i><i class="o">OFF</i></span></span>
+        <span class="g">クーポン獲得</span>
+      </a>
+      <a class="mt fr" href="https://coupon.rakuten.co.jp/getCoupon?getkey=V1FFTi1WRDUzLTFFNlQtQkRPSg--&amp;rt=" target="_blank" rel="noopener">
+        <span class="k">3箱目</span>
+        <span class="fr-t">無料</span>
+        <span class="g">クーポン獲得</span>
+      </a>
+    </div>
+    <div class="sum rv">
+      <p class="l"><span class="ib">3箱まとめて買うと</span></p>
+      <p class="v"><s>8,748円</s><i class="ar" aria-hidden="true"></i><b>約3,940</b><small>円</small></p>
+      <p class="n">※2,916円の15包を3箱、3枚のクーポンを使った場合の目安です。</p>
+    </div>
 
     <div class="common rv">
-      <p class="common-h"><span>20%OFF</span><i>&amp;</i><span>1箱無料</span></p>
-      <p class="common-t"><span class="ib">どちらのクーポンも</span><span class="ib">対象はこの<b class="num">4</b>商品です</span></p>
+      <p class="common-h"><span>15包シリーズ</span></p>
+      <p class="common-t"><span class="ib">3枚のクーポンの対象は</span><span class="ib">この<b class="num">4</b>商品です</span></p>
       <div class="items">
         <a class="item" href="https://item.rakuten.co.jp/danjiki-dojo/0002/" target="_blank" rel="noopener">
           <img src="images/it-0002.jpg" alt="ポケット優光泉 スタンダード 15包" width="640" height="640" loading="lazy">
           <span class="bd"><span class="nm">ポケット優光泉<small>スタンダード 20ml×15包</small></span>
-            <span class="tags"><em>20%OFF</em><em>3箱で1箱無料</em></span>
+            <span class="tags"><em>20%OFF</em><em>2箱目45%OFF</em><em>3箱目無料</em></span>
             <span class="pr">2,916<small>円</small><i>税込</i></span></span>
         </a>
         <a class="item" href="https://item.rakuten.co.jp/danjiki-dojo/7003/" target="_blank" rel="noopener">
           <img src="images/it-7003.jpg" alt="ポケット優光泉 ミカン 15包" width="640" height="640" loading="lazy">
           <span class="bd"><span class="nm">ポケット優光泉<small>ミカン 20ml×15包</small></span>
-            <span class="tags"><em>20%OFF</em><em>3箱で1箱無料</em></span>
+            <span class="tags"><em>20%OFF</em><em>2箱目45%OFF</em><em>3箱目無料</em></span>
             <span class="pr">2,916<small>円</small><i>税込</i></span></span>
         </a>
         <a class="item" href="https://item.rakuten.co.jp/danjiki-dojo/0058/" target="_blank" rel="noopener">
           <img src="images/it-0058.jpg" alt="ポケット優光泉 ザクローズ 15包" width="640" height="640" loading="lazy">
           <span class="bd"><span class="nm">ポケット優光泉<small>ザクローズ 20ml×15包</small></span>
-            <span class="tags"><em>20%OFF</em><em>3箱で1箱無料</em></span>
+            <span class="tags"><em>20%OFF</em><em>2箱目45%OFF</em><em>3箱目無料</em></span>
             <span class="pr">2,916<small>円</small><i>税込</i></span></span>
         </a>
         <a class="item" href="https://item.rakuten.co.jp/danjiki-dojo/0046/" target="_blank" rel="noopener">
           <img src="images/it-0046.jpg" alt="ポケット優光泉 濃縮和漢発酵 15包" width="640" height="640" loading="lazy">
           <span class="bd"><span class="nm">ポケット優光泉<small>濃縮和漢発酵 20ml×15包</small></span>
-            <span class="tags"><em>20%OFF</em><em>3箱で1箱無料</em></span>
+            <span class="tags"><em>20%OFF</em><em>2箱目45%OFF</em><em>3箱目無料</em></span>
             <span class="pr">2,916<small>円</small><i>税込</i></span></span>
         </a>
       </div>
     </div>
-    <p class="note">※表示価格は税込の通常価格です。クーポンはご注文時に適用されます。</p>
+    <p class="note">※表示価格は税込の通常価格です。クーポンはご注文時に適用されます。酵素ゼリーは対象外です。</p>
   </section>
 
   <!-- ===== ポケット優光泉6包 1,000円ぽっきり ===== -->
@@ -814,7 +852,7 @@ a{color:inherit;text-decoration:none}
           <p class="cp">いちばん人気の基本の味と、並んで人気の梅。最初の1本に。</p>
           <div class="opts">
             <a class="opt" href="https://item.rakuten.co.jp/danjiki-dojo/0090/" target="_blank" rel="noopener"><span class="nm">ボトル 600ml<em>クーポン対象</em></span><span class="pr">4,700<small>円</small></span></a>
-            <a class="opt" href="https://item.rakuten.co.jp/danjiki-dojo/0002/" target="_blank" rel="noopener"><span class="nm">ポケット 15包<em class="tr">お試しクーポン対象</em></span><span class="pr">2,916<small>円</small></span></a>
+            <a class="opt" href="https://item.rakuten.co.jp/danjiki-dojo/0002/" target="_blank" rel="noopener"><span class="nm">ポケット 15包<em class="tr">まとめ買いクーポン対象</em></span><span class="pr">2,916<small>円</small></span></a>
           </div>
         </div>
       </article>
@@ -827,7 +865,7 @@ a{color:inherit;text-decoration:none}
           <div class="opts">
             <a class="opt" href="https://item.rakuten.co.jp/danjiki-dojo/7001/" target="_blank" rel="noopener"><span class="nm">ボトル 600ml<em>クーポン対象</em></span><span class="pr">4,700<small>円</small></span></a>
             <a class="opt" href="https://item.rakuten.co.jp/danjiki-dojo/7002/" target="_blank" rel="noopener"><span class="nm">ボトル 600ml×2本<em>クーポン対象</em></span><span class="pr">9,180<small>円</small></span></a>
-            <a class="opt" href="https://item.rakuten.co.jp/danjiki-dojo/7003/" target="_blank" rel="noopener"><span class="nm">ポケット 15包<em class="tr">お試しクーポン対象</em></span><span class="pr">2,916<small>円</small></span></a>
+            <a class="opt" href="https://item.rakuten.co.jp/danjiki-dojo/7003/" target="_blank" rel="noopener"><span class="nm">ポケット 15包<em class="tr">まとめ買いクーポン対象</em></span><span class="pr">2,916<small>円</small></span></a>
           </div>
         </div>
       </article>
@@ -840,7 +878,7 @@ a{color:inherit;text-decoration:none}
           <div class="opts">
             <a class="opt" href="https://item.rakuten.co.jp/danjiki-dojo/0063/" target="_blank" rel="noopener"><span class="nm">ボトル 600ml<em>クーポン対象</em></span><span class="pr">4,700<small>円</small></span></a>
             <a class="opt" href="https://item.rakuten.co.jp/danjiki-dojo/0064/" target="_blank" rel="noopener"><span class="nm">ボトル 600ml×2本<em>クーポン対象</em></span><span class="pr">7,992<small>円</small></span></a>
-            <a class="opt" href="https://item.rakuten.co.jp/danjiki-dojo/0058/" target="_blank" rel="noopener"><span class="nm">ポケット 15包<em class="tr">お試しクーポン対象</em></span><span class="pr">2,916<small>円</small></span></a>
+            <a class="opt" href="https://item.rakuten.co.jp/danjiki-dojo/0058/" target="_blank" rel="noopener"><span class="nm">ポケット 15包<em class="tr">まとめ買いクーポン対象</em></span><span class="pr">2,916<small>円</small></span></a>
           </div>
         </div>
       </article>
@@ -853,7 +891,7 @@ a{color:inherit;text-decoration:none}
           <div class="opts">
             <a class="opt" href="https://item.rakuten.co.jp/danjiki-dojo/0037_1/" target="_blank" rel="noopener"><span class="nm">ボトル 600ml<em>クーポン対象</em></span><span class="pr">4,700<small>円</small></span></a>
             <a class="opt" href="https://item.rakuten.co.jp/danjiki-dojo/0037_2/" target="_blank" rel="noopener"><span class="nm">ボトル 600ml×2本<em>クーポン対象</em></span><span class="pr">9,180<small>円</small></span></a>
-            <a class="opt" href="https://item.rakuten.co.jp/danjiki-dojo/0046/" target="_blank" rel="noopener"><span class="nm">ポケット 15包<em class="tr">お試しクーポン対象</em></span><span class="pr">2,916<small>円</small></span></a>
+            <a class="opt" href="https://item.rakuten.co.jp/danjiki-dojo/0046/" target="_blank" rel="noopener"><span class="nm">ポケット 15包<em class="tr">まとめ買いクーポン対象</em></span><span class="pr">2,916<small>円</small></span></a>
           </div>
         </div>
       </article>
