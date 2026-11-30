@@ -12,7 +12,7 @@
 <style>
 /* =========================================================
    断食道場SHOP 楽天スーパーSALE 2026年12月（クリスマス版）
-   ・内容はブラックフライデー版と同じ（15%先着→10%自動切替／お試し2クーポン／2包プレゼント／飲みくらべBOX／味から選ぶ／読みもの）
+   ・内容はブラックフライデー版と同じ（15%先着→10%自動切替／お試し2クーポン／飲みくらべBOX／味から選ぶ／読みもの）
    ・配色＝クリスマスの赤 × もみの木の緑 × 金 × 雪の白
    ・FV＝赤い夜空に雪、もみの木の前に優光泉のボトル
    ・文字の影・縁取りは使わない／英字の飾りラベルは使わない
@@ -60,10 +60,7 @@ a{color:inherit;text-decoration:none}
 .top{display:flex;align-items:center;gap:12px;padding:12px var(--pad);background:var(--green-d)}
 .top .logo{display:block;background:#fff;border-radius:6px;padding:6px 10px}
 .top .logo img{height:24px;width:auto}
-.top .to-present{margin-left:auto;display:inline-flex;align-items:center;gap:8px;padding:9px 18px;border-radius:999px;background:var(--red);color:#fff;font-size:15px;font-weight:900;letter-spacing:.06em;white-space:nowrap;box-shadow:0 3px 0 var(--red-d);transition:transform .15s,box-shadow .15s}
-.top .to-present:hover{transform:translateY(2px);box-shadow:0 1px 0 var(--red-d)}
-.top .to-present svg{width:18px;height:18px;flex:none}
-.top .to-shop{font-size:14px;font-weight:700;color:var(--gold-l);white-space:nowrap}
+.top .to-shop{margin-left:auto;font-size:14px;font-weight:700;color:var(--gold-l);white-space:nowrap}
 .top .to-shop::after{content:"";display:inline-block;width:6px;height:6px;margin-left:8px;border-top:2px solid currentColor;border-right:2px solid currentColor;transform:translateY(-1px) rotate(45deg)}
 
 /* ---------- FV ---------- */
@@ -210,49 +207,6 @@ a{color:inherit;text-decoration:none}
 .dlg-x::after{transform:rotate(-45deg)}
 .dlg-grid{margin-top:14px;display:grid;grid-template-columns:repeat(4,1fr);gap:10px}
 
-/* ---------- プレゼント ---------- */
-.gift{overflow:hidden}
-.gift>*:not(.snow){position:relative;z-index:1}
-.gift .h2{margin-top:20px}
-.gift-cond{margin-top:4px;font-size:14px;font-weight:700;color:#cfe0d6}
-.gift-big{margin-top:12px;display:flex;align-items:baseline;justify-content:center;flex-wrap:wrap;gap:0 6px;line-height:1.1}
-.gift-big .k{font-size:32px;font-weight:900}
-.gift-big .ib{display:inline-flex;align-items:baseline}
-.gift-big .n{font-family:"Jost",sans-serif;font-weight:600;font-size:min(26vw,124px);line-height:.9;color:var(--gold-l)}
-.gift-big .u{font-size:44px;font-weight:900;color:var(--gold-l)}
-.gift-big .p{font-size:32px;font-weight:900}
-.gift-stage{position:relative;height:350px;margin-top:6px}
-.gbox{position:absolute;left:50%;bottom:0;width:240px;margin-left:-120px;height:300px}
-.gbox .front{position:absolute;left:0;right:0;bottom:0;height:140px;background:var(--red);z-index:3;border-radius:0 0 6px 6px}
-.gbox .lid{position:absolute;left:-10px;right:-10px;bottom:140px;height:40px;background:#d3203d;z-index:4;border-radius:4px;transform-origin:100% 100%;transition:transform 1s var(--spring) .1s}
-.gbox .front::before,.gbox .lid::before{content:"";position:absolute;left:50%;top:0;bottom:0;width:30px;margin-left:-15px;background:var(--g-gold)}
-.gbox .bow{position:absolute;left:50%;bottom:100%;width:96px;height:42px;margin-left:-48px}
-.gbox .bow::before,.gbox .bow::after{content:"";position:absolute;bottom:0;width:46px;height:32px;border:7px solid var(--gold);border-radius:50%/60% 60% 40% 40%}
-.gbox .bow::before{left:0;transform:rotate(-14deg)}
-.gbox .bow::after{right:0;transform:rotate(14deg)}
-.gbox .pk{position:absolute;left:auto;right:auto;bottom:40px;width:72px;z-index:2;transform:translateY(120px);opacity:0;transition:transform 1.1s var(--spring),opacity .4s ease;filter:drop-shadow(0 8px 14px #0006)}
-.gbox .pk.mik{left:36px;transition-delay:.45s}
-.gbox .pk.zak{right:36px;transition-delay:.6s}
-.gift-stage.open .lid{transform:rotate(20deg);z-index:1}
-.gift-stage.open .pk.mik{transform:translateY(0) rotate(-8deg);opacity:1}
-.gift-stage.open .pk.zak{transform:translateY(0) rotate(8deg);opacity:1}
-.no-js .gift-stage .pk{transform:none;opacity:1}
-.burst{position:absolute;left:50%;bottom:150px;width:0;height:0;z-index:0}
-.burst i{position:absolute;left:-3px;bottom:0;width:6px;height:26px;border-radius:3px;background:var(--gold-l);transform-origin:50% 100%;opacity:0}
-.burst i:nth-child(1){--a:-70deg}.burst i:nth-child(2){--a:-50deg}.burst i:nth-child(3){--a:-30deg}.burst i:nth-child(4){--a:-10deg}
-.burst i:nth-child(5){--a:10deg}.burst i:nth-child(6){--a:30deg}.burst i:nth-child(7){--a:50deg}.burst i:nth-child(8){--a:70deg}
-.burst i:nth-child(even){background:#fff}
-.gift-stage.open .burst i{animation:burst 1.2s var(--ease) .8s both}
-@keyframes burst{0%{opacity:0;transform:rotate(var(--a)) translateY(-40px) scaleY(.2)}40%{opacity:1;transform:rotate(var(--a)) translateY(-150px) scaleY(1)}100%{opacity:0;transform:rotate(var(--a)) translateY(-190px) scaleY(.3)}}
-.gift-names{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:24px}
-.gift-names div{padding:12px 4px;background:#fff;color:var(--ink);border-radius:999px;font-size:21px;font-weight:900;line-height:1.3}
-.gift-names i{display:inline-block;width:12px;height:12px;border-radius:50%;margin-right:8px;vertical-align:1px}
-.gift-names small{display:block;font-size:14px;font-weight:700;color:var(--sub)}
-.gift-term{margin-top:24px;background:var(--red);color:#fff;padding:20px 16px 18px;border-radius:14px;box-shadow:inset 0 0 0 2px var(--gold)}
-.gift-term .lbl{font-size:15px;font-weight:900;letter-spacing:.14em;color:var(--gold-l)}
-.gift-term .v{margin-top:4px;font-size:19px;font-weight:700;line-height:1.6}
-.gift-term .v b{font-family:"Jost",sans-serif;font-size:30px;font-weight:500}
-
 /* ---------- お試し：対象商品 ---------- */
 .ticket+.ticket{margin-top:30px}
 .common{position:relative;margin-top:50px;padding:34px 16px 16px;border:2px solid var(--green);border-radius:12px;background:#fff}
@@ -354,8 +308,7 @@ a{color:inherit;text-decoration:none}
 .fine{padding:30px var(--pad) 32px;background:var(--green-d);text-align:center}
 .fine li{list-style:none;font-size:14px;line-height:1.8;color:#cfe0d6}
 .foot{padding:26px var(--pad) 44px;text-align:center;background:var(--green-d);border-top:1px solid #d2aa5544}
-.foot .foot-present{display:block;width:100%;margin-bottom:22px;padding:15px;border-radius:999px;background:var(--red);color:#fff;box-shadow:0 4px 0 var(--red-d);font-size:18px;font-weight:900;letter-spacing:.06em;line-height:1.3}
-.foot>a:not(.foot-present){display:inline-block;background:#fff;border-radius:6px;padding:8px 14px}
+.foot>a{display:inline-block;background:#fff;border-radius:6px;padding:8px 14px}
 .foot img{height:28px;width:auto}
 .foot p{margin-top:12px;font-size:14px;color:#9fb8aa}
 
@@ -384,14 +337,6 @@ a{color:inherit;text-decoration:none}
   .side-r .cdbox .cd-n{gap:2px}
   .side-r .cdbox .cd-n b{font-size:28px;min-width:0}
   .side-r .cdbox .cd-n small{font-size:14px;margin-right:3px;white-space:nowrap}
-  .side-gift{display:grid;grid-template-columns:auto 1fr;gap:12px;align-items:center;margin-top:12px;padding:12px 14px;border:1px solid #d2aa5599;border-radius:10px;text-align:left;transition:background .2s}
-  .side-gift:hover{background:#ffffff12}
-  .side-gift .pks{display:flex}
-  .side-gift .pks img{width:24px}
-  .side-gift .pks img:first-child{transform:rotate(-8deg)}
-  .side-gift .pks img+img{margin-left:-4px;transform:rotate(8deg)}
-  .side-gift p{font-size:14px;font-weight:700;line-height:1.5}
-  .side-gift p b{display:block;font-size:19px;font-weight:900;color:var(--gold-l)}
   .side-box{display:block;margin-top:12px;transition:opacity .2s}
   .side-box img{border-radius:6px}
   .side-box:hover{opacity:.85}
@@ -415,8 +360,6 @@ a{color:inherit;text-decoration:none}
   .pk{width:28px}
   .pk.l{left:calc(50% - 126px)}
   .pk.r{left:calc(50% + 98px)}
-  .top .to-shop{display:none}
-  .top .to-present{font-size:14px;padding:8px 14px}
   .rib{font-size:18px;padding:9px 30px 10px}
   .ticket .what{font-size:21px}
   .ticket .body .off{font-size:33vw}
@@ -424,9 +367,6 @@ a{color:inherit;text-decoration:none}
   .ticket .get{font-size:17px;padding:16px 10px;margin:4px 14px 18px}
   .dash-sub{font-size:23px}
   .point .l{font-size:23px}
-  .gift-big .k,.gift-big .p{font-size:28px}
-  .gift-big .u{font-size:38px}
-  .gift-names div{font-size:19px}
   .items{gap:10px}
   .item .bd{padding:10px 8px 12px}
   .item .nm{font-size:15px}
@@ -454,14 +394,6 @@ a{color:inherit;text-decoration:none}
   .entry .x b{font-size:68px}
   .entry .x span{font-size:34px}
 }
-/* ---------- スマホ固定ボタン ---------- */
-.fix-present{display:none}
-@media (max-width:600px){
-  .fix-present{display:block;position:fixed;left:0;right:0;bottom:0;z-index:80;padding:10px 14px calc(10px + env(safe-area-inset-bottom));background:linear-gradient(transparent,#0a2c20cc 30%)}
-  .fix-present span{display:flex;align-items:center;justify-content:center;gap:8px;padding:13px 12px;border-radius:999px;background:var(--red);color:#fff;font-size:17px;font-weight:900;letter-spacing:.06em;box-shadow:0 4px 0 var(--red-d),0 8px 24px #0008}
-  .fix-present svg{width:20px;height:20px}
-  body{padding-bottom:84px}
-}
 @media (prefers-reduced-motion:reduce){
   .snow i,.bulb,.tree .lt,.tree .star{animation:none}
   .gbox .lid,.gbox .pk{transition:none}
@@ -473,7 +405,6 @@ a{color:inherit;text-decoration:none}
 
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
   <symbol id="star" viewBox="0 0 24 24"><path d="M12 1.5l2.9 6.6 7.1.6-5.4 4.7 1.6 7-6.2-3.7-6.2 3.7 1.6-7L2 8.7l7.1-.6z"/></symbol>
-  <symbol id="giftic" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><rect x="3" y="9" width="18" height="12" rx="1.5"/><path d="M2 9h20M12 9v12M12 9c-2-4-6-5-6-2.5S10 9 12 9zm0 0c2-4 6-5 6-2.5S14 9 12 9z"/></g></symbol>
 </svg>
 
 <div class="rail-snow" data-snow="38" aria-hidden="true"></div>
@@ -486,7 +417,6 @@ a{color:inherit;text-decoration:none}
     <p class="side-date"><b>12.4</b>（金）20:00 〜<br><b>12.11</b>（金）1:59</p>
     <nav class="guide">
       <a href="#dash"><svg><use href="#star"/></svg>スタートダッシュ15%OFF</a>
-      <a href="#gift"><svg><use href="#star"/></svg>2包プレゼント</a>
       <a href="#trial"><svg><use href="#star"/></svg>お試し商品クーポン</a>
       <a href="#box"><svg><use href="#star"/></svg>飲みくらべBOX</a>
       <a href="#flavor"><svg><use href="#star"/></svg>味から選ぶ</a>
@@ -503,10 +433,6 @@ a{color:inherit;text-decoration:none}
       <p class="cd-l" data-cd-label>スーパーSALE開始まで</p>
       <p class="cd-n" data-cd><b>-</b><small>日</small><b>--</b><small>時間</small><b>--</b><small>分</small><b>--</b><small>秒</small></p>
     </div>
-    <a class="side-gift" href="#gift">
-      <span class="pks"><img src="images/pk-mik.png" alt=""><img src="images/pk-zak.png" alt=""></span>
-      <p>2,000円以上のご購入で<b>2包プレゼント</b></p>
-    </a>
     <a class="side-box" href="https://www.rakuten.ne.jp/gold/danjiki-dojo/event/201712/20261013_autumn-tastingfair.html" target="_blank" rel="noopener">
       <img src="images/tasting-banner.jpg" alt="5種類の酵素ドリンクを味比べ 6回分お試しセット 1,000円" width="1600" height="900" loading="lazy">
       <span>はじめての方は飲みくらべBOXから</span>
@@ -518,7 +444,6 @@ a{color:inherit;text-decoration:none}
 
   <header class="top">
     <a class="logo" href="https://www.rakuten.co.jp/danjiki-dojo/" target="_blank" rel="noopener"><img src="images/logo-wide.jpg" alt="断食道場ショップ" width="540" height="90"></a>
-    <a class="to-present" href="#gift"><svg><use href="#giftic"/></svg>2包もらえる</a>
     <a class="to-shop" href="https://www.rakuten.co.jp/danjiki-dojo/" target="_blank" rel="noopener">ショップトップ</a>
   </header>
 
@@ -632,36 +557,6 @@ a{color:inherit;text-decoration:none}
       <p class="note">※表示価格は税込の通常価格です。定期購入はクーポンの対象外です。対象外の商品がある場合がありますので、各商品ページでご確認ください。</p>
     </div>
   </dialog>
-
-  <!-- ===== 2包プレゼント ===== -->
-  <section class="sec green gift" id="gift">
-    <div class="snow" data-snow="30" aria-hidden="true"></div>
-    <p class="rib gold rv">プレゼントキャンペーン</p>
-    <h2 class="h2 rv"><span class="ib">期間中<span class="num">2,000</span>円以上</span><span class="ib">ご購入の方に</span></h2>
-    <p class="gift-cond rv">※継続定期購入分は対象外です</p>
-    <p class="gift-big rv"><span class="k">酵素ドリンク</span><span class="ib"><span class="n">2</span><span class="u">包</span><span class="p">プレゼント</span></span></p>
-
-    <div class="gift-stage" data-gift>
-      <div class="gbox">
-        <img class="pk mik" src="images/pk-mik.png" alt="ポケット優光泉 ミカン">
-        <img class="pk zak" src="images/pk-zak.png" alt="ポケット優光泉 ザクローズ">
-        <span class="burst"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span>
-        <div class="lid"><span class="bow"></span></div>
-        <div class="front"></div>
-      </div>
-    </div>
-
-    <div class="gift-names rv">
-      <div><i style="background:var(--mik)"></i>ミカン<small>個包装 1包</small></div>
-      <div><i style="background:var(--zak)"></i>ザクローズ<small>個包装 1包</small></div>
-    </div>
-    <p class="lead rv">飲みくらべBOXにも入っている人気の2つの味を、1包ずつ。</p>
-
-    <div class="gift-term rv">
-      <p class="lbl">プレゼント対象期間</p>
-      <p class="v"><span class="ib"><b>12.4</b>（金）20:00 〜</span><span class="ib"><b>12.11</b>（金）1:59</span></p>
-    </div>
-  </section>
 
   <!-- ===== お試し商品クーポン ===== -->
   <section class="sec cream trial" id="trial">
@@ -837,13 +732,10 @@ a{color:inherit;text-decoration:none}
   </ul>
 
   <footer class="foot">
-    <a class="foot-present" href="#gift"><span class="ib">2,000円以上で</span><span class="ib">酵素ドリンク2包プレゼント</span></a>
     <a href="https://www.rakuten.co.jp/danjiki-dojo/" target="_blank" rel="noopener"><img src="images/logo-wide.jpg" alt="断食道場ショップ トップへ" width="540" height="90"></a>
     <p>酵素ドリンク 優光泉｜断食道場SHOP</p>
   </footer>
 </div>
-
-<a class="fix-present" href="#gift"><span><svg><use href="#giftic"/></svg>2,000円以上で2包プレゼント</span></a>
 <script>
 (function(){
   var b=document.body; b.classList.remove('no-js'); b.classList.add('js');
@@ -859,15 +751,12 @@ a{color:inherit;text-decoration:none}
   });
 
   /* ふわっと表示 */
-  var els=document.querySelectorAll('.rv'), gift=document.querySelector('[data-gift]');
+  var els=document.querySelectorAll('.rv');
   if('IntersectionObserver' in window){
     var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}});},{rootMargin:'0px 0px -8% 0px'});
     els.forEach(function(el){io.observe(el);});
-    var gio=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){gift.classList.add('open');gio.disconnect();}});},{threshold:.45});
-    gio.observe(gift);
   }else{
     els.forEach(function(el){el.classList.add('in');});
-    gift.classList.add('open');
   }
 
   /* 準備中クーポンは押しても飛ばない */
