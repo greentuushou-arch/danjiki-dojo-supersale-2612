@@ -421,21 +421,35 @@ a{color:inherit;text-decoration:none}
   .side-ttl .a b{font-family:"Jost",sans-serif;font-weight:600}
   .side-ttl .a span{font-weight:900}
   .side-ttl .s{display:block;font-family:"Jost",sans-serif;font-weight:600;font-size:66px;letter-spacing:-.02em;line-height:.95}
-  .side-date{margin-top:10px;font-size:14px;font-weight:700;line-height:1.7}
-  .side-date b{font-family:"Jost",sans-serif;font-size:20px;font-weight:500}
   .guide{margin-top:18px;border-top:1px solid #d2aa5599;text-align:left}
   .guide a{display:flex;gap:10px;align-items:center;padding:8px 0;border-bottom:1px solid #ffffff22;font-size:14px;font-weight:700;transition:padding .2s}
   .guide a:hover{padding-left:6px;color:var(--gold-l)}
   .guide a svg{width:12px;height:12px;flex:none;fill:var(--gold)}
-  .side-r .cdbox{background:var(--red);color:#fff;padding:14px 8px 12px;border-radius:10px;box-shadow:inset 0 0 0 2px var(--gold)}
-  .side-r .cdbox .cd-l{color:var(--gold-l);font-size:14px}
-  .side-r .cdbox .cd-n{gap:2px}
-  .side-r .cdbox .cd-n b{font-size:28px;min-width:0}
-  .side-r .cdbox .cd-n small{font-size:14px;margin-right:3px;white-space:nowrap}
-  .side-box{display:block;margin-top:12px;transition:opacity .2s}
-  .side-box img{border-radius:6px}
-  .side-box:hover{opacity:.85}
-  .side-box span{display:block;margin-top:6px;font-size:14px;font-weight:700}
+  .side .cdbox{margin-top:14px;background:var(--red);color:#fff;padding:12px 6px 10px;border-radius:10px;box-shadow:inset 0 0 0 2px var(--gold)}
+  .side .cdbox .cd-l{color:var(--gold-l);font-size:14px}
+  .side .cdbox .cd-n{gap:2px}
+  .side .cdbox .cd-n b{font-size:28px;min-width:0}
+  .side .cdbox .cd-n small{font-size:14px;margin-right:3px;white-space:nowrap}
+  .rc,.rt{display:block;border-radius:12px;overflow:hidden;transition:transform .2s var(--ease)}
+  .rc:hover,.rt:hover{transform:translateY(-3px)}
+  .rc[hidden]{display:none}
+  .rc{background:#fff;color:var(--red);box-shadow:0 0 0 2px var(--gold)}
+  .rc-h{display:block;background:var(--red);color:#fff;padding:7px 4px;font-size:15px;font-weight:900;letter-spacing:.04em}
+  .rc-b{display:block;padding:10px 6px 4px}
+  .rc-k{display:block;font-size:17px;font-weight:900;color:var(--ink)}
+  .rc .off{font-size:76px;margin-top:4px}
+  .rc-t{display:block;margin-top:6px;font-size:14px;font-weight:700;color:var(--sub)}
+  .rc-g,.rt-g{display:block;margin:8px 12px 12px;padding:10px 4px;border-radius:999px;font-size:15px;font-weight:900;color:#fff}
+  .rc-g{background:var(--red);box-shadow:0 4px 0 var(--red-d)}
+  .rt{margin-top:16px;background:#fff;color:var(--green);box-shadow:0 0 0 3px #00a051}
+  .rt-h{display:flex;align-items:center;justify-content:center;gap:8px;padding:12px 6px 0}
+  .rt-h .wk{width:26px;height:34px;flex:none}
+  .rt-h>span{font-size:19px;font-weight:900;line-height:1.2;text-align:left;white-space:nowrap}
+  .rt-h small{display:block;font-size:14px;color:var(--sub)}
+  .rt-m{display:block;margin-top:6px;font-size:18px;font-weight:900;color:var(--ink)}
+  .rt-big{display:block;font-size:60px;font-weight:900;line-height:1.05;color:var(--red)}
+  .rt-big small{font-size:.32em;vertical-align:.9em;margin-right:.1em;color:var(--green)}
+  .rt-g{background:var(--green);box-shadow:0 4px 0 var(--green-d)}
 }
 @media (max-width:600px){
   :root{--pad:20px}
@@ -518,7 +532,10 @@ a{color:inherit;text-decoration:none}
   <div class="side-in">
     <a class="logo" href="https://www.rakuten.co.jp/danjiki-dojo/" target="_blank" rel="noopener"><img src="images/logo-wide.jpg" alt="断食道場ショップ" width="540" height="90"></a>
     <p class="side-ttl"><span class="a"><b>Rakuten</b><span>スーパー</span></span><span class="s gold-t">SALE</span></p>
-    <p class="side-date"><b>12.4</b>（金）20:00 〜<br><b>12.11</b>（金）1:59</p>
+    <div class="cdbox">
+      <p class="cd-l" data-cd-label>スーパーSALE開始まで</p>
+      <p class="cd-n" data-cd><b>-</b><small>日</small><b>--</b><small>時間</small><b>--</b><small>分</small><b>--</b><small>秒</small></p>
+    </div>
     <nav class="guide">
       <a href="#fuku"><svg><use href="#star"/></svg>サブロー福袋（12/3〜6）</a>
       <a href="#dash"><svg><use href="#star"/></svg>スタートダッシュ15%OFF</a>
@@ -527,21 +544,28 @@ a{color:inherit;text-decoration:none}
       <a href="#pocket6"><svg><use href="#star"/></svg>6包 1,000円ぽっきり</a>
       <a href="#flavor"><svg><use href="#star"/></svg>味から選ぶ</a>
       <a href="#reads"><svg><use href="#star"/></svg>読みもの</a>
-      <a href="#entry"><svg><use href="#star"/></svg>エントリー</a>
     </nav>
   </div>
 </aside>
 
 <!-- ===== PC 右レール ===== -->
-<aside class="side side-r" aria-label="開催情報">
+<aside class="side side-r" aria-label="おすすめクーポン">
   <div class="side-in">
-    <div class="cdbox">
-      <p class="cd-l" data-cd-label>スーパーSALE開始まで</p>
-      <p class="cd-n" data-cd><b>-</b><small>日</small><b>--</b><small>時間</small><b>--</b><small>分</small><b>--</b><small>秒</small></p>
-    </div>
-    <a class="side-box" href="https://item.rakuten.co.jp/danjiki-dojo/1000/" target="_blank" rel="noopener">
-      <img src="images/sale/1000.jpg" alt="ポケット優光泉 6包" width="720" height="720" loading="lazy">
-      <span>はじめての方は6包 1,000円ぽっきり</span>
+    <a class="rc" href="https://coupon.rakuten.co.jp/getCoupon?getkey=U0tMUC1ITjZGLUpBV1ktQ1Y3SA--&amp;rt=" target="_blank" rel="noopener" data-phase="15">
+      <span class="rc-h">スタートダッシュ 先着200名様</span>
+      <span class="rc-b"><span class="rc-k">店内全品</span><span class="off"><b>15</b><span class="off__u"><i class="p">%</i><i class="o">OFF</i></span></span><span class="rc-t">12/5（土）23:59まで</span></span>
+      <span class="rc-g">クーポンを獲得する</span>
+    </a>
+    <a class="rc" href="https://coupon.rakuten.co.jp/getCoupon?getkey=S1hGWi1aU1c2LUg1NEEtNEM0UQ--&amp;rt=" target="_blank" rel="noopener" data-phase="10" hidden>
+      <span class="rc-h">スタートダッシュ終了後も</span>
+      <span class="rc-b"><span class="rc-k">店内全品</span><span class="off"><b>10</b><span class="off__u"><i class="p">%</i><i class="o">OFF</i></span></span><span class="rc-t">12/11（金）1:59まで</span></span>
+      <span class="rc-g">クーポンを獲得する</span>
+    </a>
+    <a class="rt" href="#teiki">
+      <span class="rt-h"><svg class="wk"><use href="#wakaba"/></svg><span><small>はじめての方へ</small>新規 定期購入</span></span>
+      <span class="rt-m">1回目が</span>
+      <span class="rt-big"><small>実質</small>半額</span>
+      <span class="rt-g">くわしく見る</span>
     </a>
   </div>
 </aside>
