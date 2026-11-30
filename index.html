@@ -12,7 +12,7 @@
 <style>
 /* =========================================================
    断食道場SHOP 楽天スーパーSALE 2026年12月（クリスマス版）
-   ・内容はブラックフライデー版と同じ（15%先着→10%自動切替／お試し2クーポン／飲みくらべBOX／味から選ぶ／読みもの）
+   ・内容はブラックフライデー版と同じ（15%先着→10%自動切替／お試し2クーポン／サブロー福袋(12/3〜6)／ポケット6包1,000円ぽっきり／味から選ぶ／読みもの）
    ・配色＝クリスマスの赤 × もみの木の緑 × 金 × 雪の白
    ・FV＝赤い夜空に雪、もみの木の前に優光泉のボトル
    ・文字の影・縁取りは使わない／英字の飾りラベルは使わない
@@ -228,9 +228,41 @@ a{color:inherit;text-decoration:none}
 .item .pr small{font-family:"Noto Sans JP",sans-serif;font-size:16px;font-weight:700;margin-left:2px}
 .item .pr i{font-style:normal;font-family:"Noto Sans JP",sans-serif;font-size:14px;font-weight:700;color:var(--sub);margin-left:4px}
 
-/* ---------- 飲みくらべBOX ---------- */
-.box-bnr{display:block;margin-top:24px;margin-inline:calc(var(--pad) * -1);transition:opacity .2s}
-.box-bnr:hover{opacity:.88}
+/* ---------- サブロー福袋 ---------- */
+.fuku{background:var(--red-d);color:#fff;overflow:hidden}
+.fuku>*:not(.snow){position:relative;z-index:1}
+.fuku-when{margin-top:18px;display:flex;align-items:baseline;justify-content:center;gap:4px;line-height:1;white-space:nowrap}
+.fuku-when .n{font-family:"Jost",sans-serif;font-weight:600;font-size:min(9.4vw,60px);color:var(--gold-l)}
+.fuku-when .w{font-size:min(4.2vw,17px);font-weight:900}
+.fuku-when .t{font-family:"Jost",sans-serif;font-size:min(5vw,26px);font-weight:500}
+.fuku-when .arw{display:block;flex:none;align-self:center;width:12px;height:12px;margin:0 8px 0 4px;border-top:2px solid var(--gold);border-right:2px solid var(--gold);transform:rotate(45deg)}
+.fuku .h2{margin-top:14px}
+.fuku-state{display:inline-block;margin-top:10px;padding:4px 18px;border-radius:999px;background:var(--gold-l);color:var(--red-d);font-size:22px;font-weight:900;letter-spacing:.08em}
+.fuku-state:empty{display:none}
+.fuku-list{margin-top:24px;display:grid;gap:16px}
+.fk{display:grid;grid-template-columns:42% 1fr;align-items:center;background:#fff;color:var(--ink);border-radius:12px;overflow:hidden;box-shadow:0 0 0 2px var(--gold);transition:transform .2s var(--ease)}
+.fk:hover{transform:translateY(-3px)}
+.fk img{width:100%;height:100%;aspect-ratio:1;object-fit:cover}
+.fk-bd{display:flex;flex-direction:column;align-items:center;padding:16px 12px}
+.fk-nm{font-size:22px;font-weight:900;line-height:1.35}
+.fk-in{margin-top:6px;font-size:14px;font-weight:700;line-height:1.6;color:var(--sub)}
+.fk-was{margin-top:8px;font-size:16px;font-weight:700}
+.fk-was b{font-family:"Jost",sans-serif;font-size:22px;font-weight:600}
+.fk-pr{color:var(--price);font-family:"Jost",sans-serif;font-weight:600;font-size:min(12vw,58px);line-height:1;white-space:nowrap}
+.fk-pr small{font-family:"Noto Sans JP",sans-serif;font-size:.42em;font-weight:900;margin-left:2px}
+.fk-go{display:inline-flex;align-items:center;gap:8px;margin-top:10px;padding:9px 22px;border-radius:999px;background:var(--red);color:#fff;font-size:16px;font-weight:900}
+.fk-go::after{content:"";width:7px;height:7px;border-top:2px solid currentColor;border-right:2px solid currentColor;transform:rotate(45deg)}
+.fuku .note{color:#ffd5db}
+
+/* ---------- ポケット6包 1,000円 ---------- */
+.p6{display:block;margin-top:24px;border-radius:12px;overflow:hidden;box-shadow:0 10px 30px #0f3d2c22;transition:opacity .2s}
+.p6:hover{opacity:.9}
+.p6-price{margin-top:22px;display:flex;flex-direction:column;align-items:center;gap:12px;line-height:1;white-space:nowrap}
+.p6-price .free{display:inline-block;padding:8px 26px;border-radius:999px;background:var(--green);color:#fff;font-size:22px;font-weight:900;letter-spacing:.1em}
+.p6-price .v{display:inline-flex;align-items:baseline;color:var(--price);font-size:min(17vw,112px)}
+.p6-price .v b{font-family:"Jost",sans-serif;font-weight:600;letter-spacing:-.02em}
+.p6-price .v .y{font-size:.5em;font-weight:900}
+.p6-price .v .k{font-size:.35em;font-weight:900;margin-left:4px;color:var(--ink)}
 .box-facts{margin-top:22px;display:grid;grid-template-columns:repeat(3,1fr);border-top:2px solid var(--green);border-bottom:2px solid var(--green)}
 .box-facts div{padding:14px 2px;line-height:1.2;font-size:15px;font-weight:700}
 .box-facts div+div{border-left:1px solid #0f3d2c33}
@@ -386,6 +418,8 @@ a{color:inherit;text-decoration:none}
   .flv-row .pic.set2 .p1{left:55px}
   .flv-row .pic.set2 .p2{left:72px}
   .opt .nm{font-size:15px}
+  .fk-bd{padding:14px 8px}
+  .fk-nm{font-size:19px}
   .read b{font-size:14px}
   .rm-bd b{font-size:18px}
   .dlg-grid{grid-template-columns:repeat(2,1fr)}
@@ -416,9 +450,10 @@ a{color:inherit;text-decoration:none}
     <p class="side-ttl"><span class="a"><b>Rakuten</b><span>スーパー</span></span><span class="s gold-t">SALE</span></p>
     <p class="side-date"><b>12.4</b>（金）20:00 〜<br><b>12.11</b>（金）1:59</p>
     <nav class="guide">
+      <a href="#fuku"><svg><use href="#star"/></svg>サブロー福袋（12/3〜6）</a>
       <a href="#dash"><svg><use href="#star"/></svg>スタートダッシュ15%OFF</a>
       <a href="#trial"><svg><use href="#star"/></svg>お試し商品クーポン</a>
-      <a href="#box"><svg><use href="#star"/></svg>飲みくらべBOX</a>
+      <a href="#pocket6"><svg><use href="#star"/></svg>6包 1,000円ぽっきり</a>
       <a href="#flavor"><svg><use href="#star"/></svg>味から選ぶ</a>
       <a href="#reads"><svg><use href="#star"/></svg>読みもの</a>
       <a href="#entry"><svg><use href="#star"/></svg>エントリー</a>
@@ -433,9 +468,9 @@ a{color:inherit;text-decoration:none}
       <p class="cd-l" data-cd-label>スーパーSALE開始まで</p>
       <p class="cd-n" data-cd><b>-</b><small>日</small><b>--</b><small>時間</small><b>--</b><small>分</small><b>--</b><small>秒</small></p>
     </div>
-    <a class="side-box" href="https://www.rakuten.ne.jp/gold/danjiki-dojo/event/201712/20261013_autumn-tastingfair.html" target="_blank" rel="noopener">
-      <img src="images/tasting-banner.jpg" alt="5種類の酵素ドリンクを味比べ 6回分お試しセット 1,000円" width="1600" height="900" loading="lazy">
-      <span>はじめての方は飲みくらべBOXから</span>
+    <a class="side-box" href="https://item.rakuten.co.jp/danjiki-dojo/1000/" target="_blank" rel="noopener">
+      <img src="images/sale/1000.jpg" alt="ポケット優光泉 6包" width="720" height="720" loading="lazy">
+      <span>はじめての方は6包 1,000円ぽっきり</span>
     </a>
   </div>
 </aside>
@@ -501,6 +536,38 @@ a{color:inherit;text-decoration:none}
     <p class="cd-l" data-cd-label>スーパーSALE開始まで</p>
     <p class="cd-n" data-cd><b>-</b><small>日</small><b>--</b><small>時間</small><b>--</b><small>分</small><b>--</b><small>秒</small></p>
   </div>
+
+  <!-- ===== サブローの日 限定福袋（12/3 0:00〜12/6 23:59。12/7以降は自動で非表示） ===== -->
+  <section class="sec fuku" id="fuku" data-fuku>
+    <div class="snow" data-snow="24" aria-hidden="true"></div>
+    <p class="rib gold rv">サブローの日 限定福袋</p>
+    <p class="fuku-when rv"><span class="n">12.3</span><span class="w">（木）</span><span class="arw" aria-label="から"></span><span class="n">12.6</span><span class="w">（日）</span><span class="t">23:59</span></p>
+    <h2 class="h2 rv"><span class="ib">4日間だけ販売する</span><span class="ib">お得な福袋</span></h2>
+    <p class="fuku-state" data-fuku-state></p>
+    <div class="fuku-list">
+      <a class="fk rv" href="https://item.rakuten.co.jp/danjiki-dojo/0085/" target="_blank" rel="noopener">
+        <img src="images/sale/0085.jpg" alt="サブロー笑顔袋" width="720" height="720" loading="lazy">
+        <span class="fk-bd">
+          <span class="fk-nm">サブロー笑顔袋</span>
+          <span class="fk-in">ポケット優光泉15包・6包／くわタブレット1袋／おすそわけ袋2枚</span>
+          <span class="fk-was"><b>5,916</b>円分が</span>
+          <span class="fk-pr">3,600<small>円</small></span>
+          <span class="fk-go">商品ページへ</span>
+        </span>
+      </a>
+      <a class="fk rv" href="https://item.rakuten.co.jp/danjiki-dojo/0086/" target="_blank" rel="noopener">
+        <img src="images/sale/0086.jpg" alt="サブロー笑顔2倍盛り袋" width="720" height="720" loading="lazy">
+        <span class="fk-bd">
+          <span class="fk-nm">サブロー笑顔<br>2倍盛り袋</span>
+          <span class="fk-in">優光泉600mlボトル1本／ポケット優光泉15包・6包／くわタブレット1袋／おすそわけ袋2枚</span>
+          <span class="fk-was"><b>10,616</b>円分が</span>
+          <span class="fk-pr">7,200<small>円</small></span>
+          <span class="fk-go">商品ページへ</span>
+        </span>
+      </a>
+    </div>
+    <p class="note rv">※毎月3日〜6日の「サブローの日」だけの販売です。数量限定のため、なくなり次第終了します。</p>
+  </section>
 
   <!-- ===== スタートダッシュ ===== -->
   <section class="sec dash" id="dash">
@@ -612,21 +679,21 @@ a{color:inherit;text-decoration:none}
     <p class="note">※表示価格は税込の通常価格です。クーポンはご注文時に適用されます。</p>
   </section>
 
-  <!-- ===== 飲みくらべBOX ===== -->
-  <section class="sec box" id="box">
+  <!-- ===== ポケット優光泉6包 1,000円ぽっきり ===== -->
+  <section class="sec pocket6" id="pocket6">
     <p class="orn rv"><svg><use href="#star"/></svg></p>
-    <h2 class="h2 rv"><span class="ib">はじめての方は</span><span class="ib">飲みくらべBOXから</span></h2>
-    <a class="box-bnr rv" href="https://www.rakuten.ne.jp/gold/danjiki-dojo/event/201712/20261013_autumn-tastingfair.html" target="_blank" rel="noopener">
-      <img src="images/tasting-banner.jpg" alt="5種類の酵素ドリンクを味比べ 6回分お試しセット 送料無料1,000円" width="1600" height="900" loading="lazy">
+    <h2 class="h2 rv"><span class="ib">はじめての方は</span><span class="ib">ポケット優光泉6包から</span></h2>
+    <a class="p6 rv" href="https://item.rakuten.co.jp/danjiki-dojo/1000/" target="_blank" rel="noopener">
+      <img src="images/sale/1000.jpg" alt="ポケット優光泉 20ml×6包 国産酵素お試しセット" width="720" height="720" loading="lazy">
     </a>
+    <p class="p6-price rv"><span class="free">送料無料</span><span class="v"><b>1,000</b><span class="y">円</span><span class="k">ぽっきり</span></span></p>
     <div class="box-facts rv">
-      <div>味<b>5<small>種</small></b></div>
       <div>入り数<b>6<small>包</small></b></div>
-      <div class="y">送料無料<b>1,000<small>円</small></b></div>
+      <div>1包<b>20<small>ml</small></b></div>
+      <div class="y">送料<b>無料</b></div>
     </div>
-    <p class="lead rv">どれを買えばいいか迷ったら、まずは6回分。自分の好きな味を見つけてから、ボトルや15包を選べます。</p>
-    <a class="btn green rv" href="https://www.rakuten.ne.jp/gold/danjiki-dojo/event/201712/20261013_autumn-tastingfair.html" target="_blank" rel="noopener">飲みくらべBOXの特集を見る</a>
-    <p class="note rv">※数量限定のため、なくなり次第終了します。</p>
+    <p class="lead rv">どれを買えばいいか迷ったら、まずは6回分。続けやすさを試してから、ボトルや15包を選べます。</p>
+    <a class="btn green rv" href="https://item.rakuten.co.jp/danjiki-dojo/1000/" target="_blank" rel="noopener">商品ページを見る</a>
   </section>
 
   <!-- ===== 味から選ぶ ===== -->
@@ -776,7 +843,7 @@ a{color:inherit;text-decoration:none}
   setPhase(); setInterval(setPhase,30000);
 
   /* 売れ筋（楽天のショップ内検索・標準順） */
-  var BEST=[{"c":"0002","n":"ポケット優光泉 スタンダード/梅 15包","p":"2,916"},{"c":"0090","n":"優光泉 ボトル600ml スタンダード/梅","p":"4,700"},{"c":"0001","n":"優光泉 レギュラーボトル1200ml","p":"9,180"},{"c":"0058","n":"ポケット優光泉 ザクローズ 15包","p":"2,916"},{"c":"1000","n":"ポケット優光泉 6包","p":"1,380"},{"c":"0003","n":"3日間断食セット","p":"10,360"},{"c":"0064","n":"ザクローズ 600ml×2本","p":"7,992"},{"c":"7001","n":"優光泉 ミカン 600ml","p":"4,700"},{"c":"0004","n":"1日断食セット","p":"4,930"},{"c":"0046","n":"ポケット優光泉 濃縮和漢発酵 15包","p":"2,916"},{"c":"0063","n":"ザクローズ 600ml","p":"4,700"},{"c":"0028","n":"優光泉 プレミアム 720ml","p":"9,180"},{"c":"0050","n":"ポケット優光泉 スタンダード/梅 60包","p":"9,180"},{"c":"4001","n":"酵素ゼリー ミカン味 6包","p":"1,280"},{"c":"0040","n":"薬用酵素入浴剤 バスクレンチーム26","p":"2,530"},{"c":"0060","n":"ポケット優光泉 ザクローズ 60包","p":"9,180"},{"c":"0039_kitty","n":"優光泉×ハローキティ コップセット","p":"9,558"},{"c":"10000027","n":"3日間断食 回復食セット","p":"1,600"},{"c":"0037_2","n":"濃縮和漢発酵 600ml×2本","p":"9,180"},{"c":"0037_1","n":"濃縮和漢発酵 600ml","p":"4,700"},{"c":"0047","n":"ポケット優光泉 濃縮和漢発酵 60包","p":"9,180"},{"c":"5557","n":"くわタブレット 150粒","p":"1,620"},{"c":"0073","n":"オーサワ 有機玄米小豆ごはん","p":"320"},{"c":"7004","n":"ポケット優光泉 ミカン 60包","p":"9,180"},{"c":"0038_kitty","n":"ハローキティ 目盛付きコップ","p":"880"},{"c":"0030","n":"オーサワ 有機玄米あずき粥","p":"280"},{"c":"10000026","n":"オーサワ 有機立科みそ汁","p":"230"},{"c":"0075","n":"オーサワ 赤だしみそ汁","p":"230"},{"c":"10000025","n":"オーサワ 雑穀入り発芽玄米ごはん","p":"378"},{"c":"000069","n":"オーサワ 有機黒ごま塩","p":"300"},{"c":"0072","n":"オーサワ 有機玄米粥","p":"260"},{"c":"0071","n":"オーサワ 充実雑穀","p":"734"},{"c":"0065","n":"おやすみ着圧オープントゥ","p":"2,000"},{"c":"0087","n":"オーサワ 国産十五穀米","p":"1,650"},{"c":"0074","n":"オーサワ 十五穀シリアル","p":"710"},{"c":"7003","n":"ポケット優光泉 ミカン 15包","p":"2,916"},{"c":"4002","n":"酵素ゼリー ミカン味 15包","p":"2,200"},{"c":"7002","n":"優光泉 ミカン 600ml×2本","p":"9,180"}];
+  var BEST=[{"c":"0002","n":"ポケット優光泉 スタンダード/梅 15包","p":"2,916"},{"c":"0090","n":"優光泉 ボトル600ml スタンダード/梅","p":"4,700"},{"c":"0001","n":"優光泉 レギュラーボトル1200ml","p":"9,180"},{"c":"0058","n":"ポケット優光泉 ザクローズ 15包","p":"2,916"},{"c":"1000","n":"ポケット優光泉 6包","p":"1,000"},{"c":"0003","n":"3日間断食セット","p":"10,360"},{"c":"0064","n":"ザクローズ 600ml×2本","p":"7,992"},{"c":"7001","n":"優光泉 ミカン 600ml","p":"4,700"},{"c":"0004","n":"1日断食セット","p":"4,930"},{"c":"0046","n":"ポケット優光泉 濃縮和漢発酵 15包","p":"2,916"},{"c":"0063","n":"ザクローズ 600ml","p":"4,700"},{"c":"0028","n":"優光泉 プレミアム 720ml","p":"9,180"},{"c":"0050","n":"ポケット優光泉 スタンダード/梅 60包","p":"9,180"},{"c":"4001","n":"酵素ゼリー ミカン味 6包","p":"1,280"},{"c":"0040","n":"薬用酵素入浴剤 バスクレンチーム26","p":"2,530"},{"c":"0060","n":"ポケット優光泉 ザクローズ 60包","p":"9,180"},{"c":"0039_kitty","n":"優光泉×ハローキティ コップセット","p":"9,558"},{"c":"10000027","n":"3日間断食 回復食セット","p":"1,600"},{"c":"0037_2","n":"濃縮和漢発酵 600ml×2本","p":"9,180"},{"c":"0037_1","n":"濃縮和漢発酵 600ml","p":"4,700"},{"c":"0047","n":"ポケット優光泉 濃縮和漢発酵 60包","p":"9,180"},{"c":"5557","n":"くわタブレット 150粒","p":"1,620"},{"c":"0073","n":"オーサワ 有機玄米小豆ごはん","p":"320"},{"c":"7004","n":"ポケット優光泉 ミカン 60包","p":"9,180"},{"c":"0038_kitty","n":"ハローキティ 目盛付きコップ","p":"880"},{"c":"0030","n":"オーサワ 有機玄米あずき粥","p":"280"},{"c":"10000026","n":"オーサワ 有機立科みそ汁","p":"230"},{"c":"0075","n":"オーサワ 赤だしみそ汁","p":"230"},{"c":"10000025","n":"オーサワ 雑穀入り発芽玄米ごはん","p":"378"},{"c":"000069","n":"オーサワ 有機黒ごま塩","p":"300"},{"c":"0072","n":"オーサワ 有機玄米粥","p":"260"},{"c":"0071","n":"オーサワ 充実雑穀","p":"734"},{"c":"0065","n":"おやすみ着圧オープントゥ","p":"2,000"},{"c":"0087","n":"オーサワ 国産十五穀米","p":"1,650"},{"c":"0074","n":"オーサワ 十五穀シリアル","p":"710"},{"c":"7003","n":"ポケット優光泉 ミカン 15包","p":"2,916"},{"c":"4002","n":"酵素ゼリー ミカン味 15包","p":"2,200"},{"c":"7002","n":"優光泉 ミカン 600ml×2本","p":"9,180"}];
   function card(it,i){return '<a class="bi" href="https://item.rakuten.co.jp/danjiki-dojo/'+it.c+'/" target="_blank" rel="noopener"><span class="rk">'+(i+1)+'</span><img src="images/rank/'+it.c+'.jpg" alt="" width="300" height="300" loading="lazy"><span class="nm">'+it.n+'</span><span class="pr">'+it.p+'<small>円</small></span></a>';}
   document.querySelector('[data-best-row]').innerHTML=BEST.slice(0,6).map(card).join('');
   var dlg=document.querySelector('[data-best-dlg]'), all=document.querySelector('[data-best-all]');
@@ -786,6 +853,16 @@ a{color:inherit;text-decoration:none}
   });
   document.querySelector('[data-best-close]').addEventListener('click',function(){if(dlg.close)dlg.close();else dlg.removeAttribute('open');});
   dlg.addEventListener('click',function(e){if(e.target===dlg&&dlg.close)dlg.close();});
+
+  /* サブロー福袋：12/3 0:00〜12/6 23:59。終了後は非表示 */
+  (function(){
+    var q=(location.search.match(/now=([\d\-T:]+)/)||[])[1];
+    var now=q?new Date(q+'+09:00').getTime():Date.now();
+    var FS=new Date('2026-12-03T00:00:00+09:00').getTime(), FE=new Date('2026-12-06T23:59:59+09:00').getTime();
+    var sec=document.querySelector('[data-fuku]'), st=document.querySelector('[data-fuku-state]');
+    if(now>FE){sec.hidden=true;var g=document.querySelector('.guide a[href="#fuku"]');if(g)g.hidden=true;}
+    else st.textContent=now<FS?'12/3（木）0:00 販売開始':'ただいま販売中';
+  })();
 
   /* カウントダウン（開始前→開催中→終了） ?now=2026-12-05T10:00 で確認可 */
   var qn=(location.search.match(/now=([\d\-T:]+)/)||[])[1];
