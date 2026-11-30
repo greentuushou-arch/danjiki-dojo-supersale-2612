@@ -19,7 +19,7 @@
    ========================================================= */
 :root{
   --red:#c0122f; --red-d:#8f0c22; --red-fv:#ad0f29;
-  --green:#0f3d2c; --green-d:#0a2c20; --green-l:#1d6a49;
+  --green:#1b6643; --green-d:#14523a; --green-l:#2b8a5c;
   --gold:#d2aa55; --gold-l:#f1dca0; --gold-d:#a77c2a;
   --g-gold:linear-gradient(100deg,#c9973c 0%,#f6e3a6 38%,#fff6d8 50%,#ecc978 64%,#c18d33 100%);
   --snow:#fffaf3; --cream:#f6ecdc; --ink:#2b1d17; --sub:#6b5a50; --price:#d0102c;
@@ -72,8 +72,8 @@ a{color:inherit;text-decoration:none}
 .bulb{animation:bulb 2.4s ease-in-out infinite}
 .bulb:nth-of-type(3n){animation-delay:.8s}.bulb:nth-of-type(3n+1){animation-delay:1.6s}
 @keyframes bulb{0%,100%{opacity:1}50%{opacity:.45}}
-.fv-kicker{font-size:min(5vw,28px);font-weight:900;letter-spacing:.08em;white-space:nowrap}
-.fv-kicker::before,.fv-kicker::after{content:"";display:inline-block;width:1.4em;height:2px;margin:0 .5em;vertical-align:.35em;background:var(--gold-l)}
+.fv-kicker{display:flex;align-items:center;justify-content:center;gap:.5em;font-size:min(4.8vw,28px);font-weight:900;letter-spacing:.06em;white-space:nowrap}
+.fv-kicker::before,.fv-kicker::after{content:"";flex:none;width:1.4em;height:2px;background:var(--gold-l)}
 .fv-ttl{margin-top:14px;line-height:1}
 .fv-ttl .r1{display:flex;align-items:baseline;justify-content:center;gap:.08em;font-size:min(10.6vw,64px);white-space:nowrap}
 .fv-ttl .rk{font-family:"Jost",sans-serif;font-weight:600;letter-spacing:-.01em}
@@ -195,9 +195,9 @@ a{color:inherit;text-decoration:none}
 .bi .pr small{font-family:"Noto Sans JP",sans-serif;font-size:14px;font-weight:700;margin-left:1px}
 .best-more{display:flex;align-items:center;justify-content:center;gap:10px;width:100%;margin-top:16px;padding:16px;border:2px solid var(--green);border-radius:999px;background:#fff;color:var(--green);font:inherit;font-size:17px;font-weight:900;letter-spacing:.08em;cursor:pointer;transition:background .2s}
 .best-more small{font-size:14px;font-weight:700}
-.best-more:hover{background:#0f3d2c12}
+.best-more:hover{background:#1b664312}
 .best-dlg{border:0;padding:0;width:min(760px,calc(100% - 24px));max-height:calc(100% - 40px);margin:auto;border-radius:12px;background:var(--snow);color:var(--ink);box-shadow:0 20px 80px #000}
-.best-dlg::backdrop{background:#0a2c20d9}
+.best-dlg::backdrop{background:#14523ad9}
 .dlg-in{padding:0 18px 20px}
 .dlg-top{position:sticky;top:0;z-index:2;display:flex;align-items:center;justify-content:space-between;gap:12px;padding:16px 0 12px;background:var(--snow);border-bottom:2px solid var(--red);text-align:left}
 .dlg-h{font-size:20px;font-weight:900;line-height:1.4}
@@ -255,7 +255,7 @@ a{color:inherit;text-decoration:none}
 .fuku .note{color:#ffd5db}
 
 /* ---------- ポケット6包 1,000円 ---------- */
-.p6{display:block;margin-top:24px;border-radius:12px;overflow:hidden;box-shadow:0 10px 30px #0f3d2c22;transition:opacity .2s}
+.p6{display:block;margin-top:24px;border-radius:12px;overflow:hidden;box-shadow:0 10px 30px #1b664322;transition:opacity .2s}
 .p6:hover{opacity:.9}
 .p6-price{margin-top:22px;display:flex;flex-direction:column;align-items:center;gap:12px;line-height:1;white-space:nowrap}
 .p6-price .free{display:inline-block;padding:8px 26px;border-radius:999px;background:var(--green);color:#fff;font-size:22px;font-weight:900;letter-spacing:.1em}
@@ -265,7 +265,7 @@ a{color:inherit;text-decoration:none}
 .p6-price .v .k{font-size:.35em;font-weight:900;margin-left:4px;color:var(--ink)}
 .box-facts{margin-top:22px;display:grid;grid-template-columns:repeat(3,1fr);border-top:2px solid var(--green);border-bottom:2px solid var(--green)}
 .box-facts div{padding:14px 2px;line-height:1.2;font-size:15px;font-weight:700}
-.box-facts div+div{border-left:1px solid #0f3d2c33}
+.box-facts div+div{border-left:1px solid #1b664333}
 .box-facts b{display:block;font-family:"Jost",sans-serif;font-size:min(8.6vw,40px);font-weight:500;margin-top:4px;white-space:nowrap}
 .box-facts b small{font-family:"Noto Sans JP",sans-serif;font-size:17px}
 .box-facts .y b{color:var(--price);font-weight:600}
@@ -311,7 +311,7 @@ a{color:inherit;text-decoration:none}
 .others .opt .pr.see{font-family:"Noto Sans JP",sans-serif;font-size:16px;font-weight:700;color:var(--gold-l)}
 
 /* ---------- 読みもの ---------- */
-.read-main{display:block;margin-top:26px;background:#fff;border-radius:12px;overflow:hidden;box-shadow:0 10px 30px #0f3d2c1f;transition:transform .2s var(--ease)}
+.read-main{display:block;margin-top:26px;background:#fff;border-radius:12px;overflow:hidden;box-shadow:0 10px 30px #1b66431f;transition:transform .2s var(--ease)}
 .read-main:hover,.read:hover,.read-drink:hover{transform:translateY(-3px)}
 .read-main img{width:100%;aspect-ratio:16/9;object-fit:cover}
 .rm-bd{display:block;padding:16px 18px 20px}
@@ -382,7 +382,8 @@ a{color:inherit;text-decoration:none}
   .sec{padding:52px var(--pad)}
   .fv{padding-top:52px}
   .garland{height:48px}
-  .fv-kicker::before,.fv-kicker::after{width:.8em;margin:0 .35em}
+  .fv-kicker{gap:.35em}
+  .fv-kicker::before,.fv-kicker::after{width:.8em}
   .stage{height:410px}
   .tree{width:310px;margin-left:-155px;bottom:20px}
   .ground{width:330px;margin-left:-165px;height:50px}
@@ -487,7 +488,7 @@ a{color:inherit;text-decoration:none}
     <div class="snow" data-snow="46" aria-hidden="true"></div>
     <div class="garland" aria-hidden="true">
       <svg viewBox="0 0 600 64" preserveAspectRatio="none">
-        <path d="M-10 6 Q100 62 200 10 Q300 62 400 10 Q500 62 610 6" fill="none" stroke="#0a2c20" stroke-width="3"/>
+        <path d="M-10 6 Q100 62 200 10 Q300 62 400 10 Q500 62 610 6" fill="none" stroke="#14523a" stroke-width="3"/>
         <path d="M-10 6 Q100 62 200 10 Q300 62 400 10 Q500 62 610 6" fill="none" stroke="#1d6a49" stroke-width="7" stroke-dasharray="2 9" stroke-linecap="round"/>
         <g>
           <circle class="bulb" cx="40" cy="25" r="5.5" fill="#f1dca0"/><circle class="bulb" cx="100" cy="35" r="5.5" fill="#fff"/><circle class="bulb" cx="160" cy="25" r="5.5" fill="#7fd1a5"/>
@@ -496,15 +497,15 @@ a{color:inherit;text-decoration:none}
         </g>
       </svg>
     </div>
-    <p class="fv-kicker">ファスティングはじめるなら今！</p>
+    <p class="fv-kicker">ファスティングはじめるなら今!</p>
     <h1 class="fv-ttl"><span class="r1"><span class="rk">Rakuten</span><span class="sp">スーパー</span></span><span class="r2 gold-t">SALE</span></h1>
     <p class="fv-ja">酵素ドリンク<b> 優光泉</b></p>
 
     <div class="stage" aria-hidden="true">
       <svg class="tree" viewBox="0 0 300 360">
         <g class="star"><use href="#star" x="128" y="0" width="44" height="44" fill="#f6dd8f"/></g>
-        <path d="M150 34 L210 128 H182 L246 222 H210 L282 330 H18 L90 222 H54 L118 128 H90 Z" fill="#0f3d2c"/>
-        <path d="M150 34 L210 128 H182 L246 222 H210 L282 330 H150 Z" fill="#0a2c20" opacity=".55"/>
+        <path d="M150 34 L210 128 H182 L246 222 H210 L282 330 H18 L90 222 H54 L118 128 H90 Z" fill="#1b6643"/>
+        <path d="M150 34 L210 128 H182 L246 222 H210 L282 330 H150 Z" fill="#14523a" opacity=".55"/>
         <path d="M104 118 Q150 140 196 112" fill="none" stroke="#d2aa55" stroke-width="3"/>
         <path d="M72 214 Q150 246 228 204" fill="none" stroke="#d2aa55" stroke-width="3"/>
         <path d="M40 318 Q150 350 262 304" fill="none" stroke="#d2aa55" stroke-width="3"/>
